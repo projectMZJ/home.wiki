@@ -16,7 +16,7 @@ syntax.xml
 syntax-relations.xml
 
 Proces spracovania:
-Na začiatku začneme parsovať súbor text.xml, jednotlivé vety oddelené tagom <s> a slová tagom <token>. Vety budú uložené v datovej štruktúre ktorá okrem slov bude obsahovať aj head a tail zo súboru text.xml.
+Na začiatku začneme parsovať súbor text.xml, jednotlivé vety oddelené tagom "s" a slová tagom "token". Vety budú uložené v datovej štruktúre ktorá okrem slov bude obsahovať aj head a tail zo súboru text.xml.
 Následne budeme spracovaváť súbor syntax.xml. V súbore syntax.xml nájdeme riadky ktoré spájajú slová z načítanej vety (pomocou head a tail).
 Výsledkom je veta ktorá obsahuje samostatné slová alebo slovné spojenia ktoré sa hodnotitel rozhodol spojiť.
 Vetu už možeme zobraziť na výstup
