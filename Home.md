@@ -28,4 +28,4 @@ V prípade rozdielneho rozlišenia viet sa na výstup pod prvú vetu zobrazí no
 V prípade rovnakého rozlišenia viet sa do vety dokreslia nové unikátne vazby a v prípade rovnakej vazby sa grafická hrúbka vazby zvečší a objaví sa číselný index označújúci podiel -  pocet hodnotitelov ktorý zvolili túto vezbu/celkový počet hodnotitelov.
 
 Grafické rozhranie:
-Grafické rozhranie bude jednoduché. Bude obsahovat titulek, výběr balíku vět (popřípadě i výběr konkrétní vety). Možnosti prev a next se bude uživatel posunovat na další věty v balíku.
+Grafické rozhranie bude jednoduché. Bude obsahovať titulok, výber balíkov viet (poprípade aj výber konkrétnej vety). Možnosťami prev a next sa bude uživatel posúvať na dalšie vety v balíku.
