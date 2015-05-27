@@ -1,0 +1,1 @@
+Vizualizace syntactic bush pomocí SVG
