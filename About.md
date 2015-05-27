@@ -1,4 +1,5 @@
-Vizualizace syntactic bush pomocí SVG
+# Vizualizace syntactic bush pomocí SVG
+
 Vstupy aplikácie:
 
 * text.xml
