@@ -5,9 +5,9 @@ Syntactic bush je štruktúra, ktorá vznikla zobrazením viacerých syntaktick�
 
 Developers team:
 * Oliver Mačejovský - backend
-* Filip Pražák - backend
+* Filip Pražák - backend - 
 * Šimon Priadka - frontend
-* Petra Jouzová - frontend
+* Petra Jouzová - backend
 
 
 Vstupy aplikácie:
