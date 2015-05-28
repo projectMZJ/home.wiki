@@ -6,6 +6,10 @@ Syntactic bush je štruktúra, ktorá vznikla zobrazením viacerých syntaktick�
 
 ## Použité knihovny
 
+* batik-all.jar
+* javaee-web-api-7.0.jar
+* jstl-1.2.jar
+
 ## Další strany wiki
 * [Developers](https://github.com/projectMZJ/home/wiki/Developers)
 * [Documentation](https://github.com/projectMZJ/home/wiki/Documentation)
