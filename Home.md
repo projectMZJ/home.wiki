@@ -6,7 +6,7 @@ Syntactic bush je štruktúra, ktorá vznikla zobrazením viacerých syntaktick�
 
 ## Použité knihovny
 
-## Další strany
+## Další strany wiki
 * [Developers](https://github.com/projectMZJ/home/wiki/Developers)
 * [Documentation](https://github.com/projectMZJ/home/wiki/Documentation)
 * [Process of creation](https://github.com/projectMZJ/home/wiki/Process-of-creation)
