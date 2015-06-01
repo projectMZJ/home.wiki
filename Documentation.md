@@ -1,6 +1,5 @@
 # Javadoc
 * [Javadoc pre SyntacticBush](https://github.com/projectMZJ/home/blob/master/SyntacticBush/target/site/apidocs/index.html)
-* [Javadoc pre SyntacticBushAggregator](https://github.com/projectMZJ/home/blob/master/SyntacticBushAggregator/target/site/apidocs/index.html)
 * [Javadoc pre SyntacticBushWeb](https://github.com/projectMZJ/home/blob/master/SyntacticBushWeb/target/site/apidocs/index.html)
 
 # XML Schéma
