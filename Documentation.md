@@ -10,5 +10,5 @@
 # Záverečné správy
 * Filip Pražák - [xml](https://github.com/projectMZJ/home/blob/master/documents/410118_zaverecna_zprava.xml)
 * Petra Jouzová - [xml](https://github.com/projectMZJ/home/blob/master/documents/410398_zaverecna_zprava.xml) 
-* Šimon Priadka - 
-* Oliver Mačejovský - 
+* Šimon Priadka - [xml](https://github.com/projectMZJ/home/blob/master/documents/422600_zaverecna_praca.xml) 
+* Oliver Mačejovský - [xml](https://github.com/projectMZJ/home/blob/master/documents/410195_zaverecna_zprava.xml) 
